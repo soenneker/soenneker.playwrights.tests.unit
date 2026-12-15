@@ -44,7 +44,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Playwrights.TestHosts" Version="11.0.441" />
+        <PackageReference Include="Soenneker.Playwrights.TestHosts" Version="11.0.442" />
         <PackageReference Include="Soenneker.Tests.HostedUnit" Version="11.0.452" />
     </ItemGroup>
 </Project>
